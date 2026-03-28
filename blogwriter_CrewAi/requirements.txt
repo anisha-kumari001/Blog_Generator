@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+crewai
+crewai_tools
+python-dotenv
+langchain_community
+langchain-google-genai
+google-generativeai
+schedule
+pydantic
+prisma
+apscheduler
+asyncio-mqtt
+psycopg2-binary
+python-dateutil
